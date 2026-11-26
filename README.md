@@ -35,6 +35,9 @@ beyond Node 20+. A two-minute guided tour is in
 [DEMO.md](DEMO.md). Deployment (Docker or plain Node) is in
 [docs/deployment.md](docs/deployment.md).
 
+Live demo: https://frankenguard.onrender.com ·
+Demo video: https://youtu.be/LLNOAb-xXno
+
 ## How it decides
 
 Four rules, fixed order, every rule evaluated even after one fails, so
@@ -67,7 +70,7 @@ and the same ledger.
 
 Real: the rule engine, the SQLite audit chain with append-only
 triggers, the sandbox model (cookie-scoped, 60-minute idle expiry,
-4-hour absolute cap), the rate limits, the scripted scenarios, the 349
+4-hour absolute cap), the rate limits, the scripted scenarios, the 372
 unit and component tests, the 20 end-to-end tests including an axe
 accessibility pass, and the tamper demo that breaks the chain at a
 named entry.
@@ -114,7 +117,7 @@ The full story, including what broke and what the tests caught, is in
 ## Run it yourself
 
 ```sh
-npm test          # 349 Vitest tests: engine, services, API, components
+npm test          # 372 Vitest tests: engine, services, API, components
 npm run test:e2e  # 20 Playwright tests: journey, axe, layout (2 viewports)
 npm run typecheck # both TypeScript configs, strict
 npm run lint      # eslint, flat config
